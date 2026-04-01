@@ -1,0 +1,31 @@
+/* Estilos sugeridos por IA para diseño responsivo [cite: 135, 140] */
+:root {
+    --primary-color: #003366;
+    --accent-color: #00ccff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Distribución con Grid para los 3 servicios [cite: 128, 149] */
+.grid-servicios {
+    display: grid;
+    grid-template-columns: 1fr; /* Una columna en móviles [cite: 193] */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Media Query para pantallas más grandes [cite: 193] */
+@media (min-width: 768px) {
+    .grid-servicios {
+        grid-template-columns: repeat(3, 1fr); /* Tres columnas en desktop */
+    }
+}
+
+img {
+    max-width: 100%; /* Asegura que la imagen no se rompa en móvil [cite: 86] */
+    height: auto;
+}
