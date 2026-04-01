@@ -2,12 +2,36 @@
 :root {
     --primary-color: #003366;
     --accent-color: #00ccff;
+    --text-light: #ffffff;
 }
 
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     margin: 0;
+    background-color: #f4f4f4; /* Color de fondo para que resalten las secciones [cite: 146] */
+}
+
+/* Aplicando colores al encabezado para que se note el diseño [cite: 146] */
+header {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 20px;
+    text-align: center;
+}
+
+header a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Estilos para las secciones [cite: 149] */
+section {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 8px;
 }
 
 /* Distribución con Grid para los 3 servicios [cite: 128, 149] */
@@ -15,17 +39,24 @@ body {
     display: grid;
     grid-template-columns: 1fr; /* Una columna en móviles [cite: 193] */
     gap: 20px;
-    padding: 20px;
 }
 
 /* Media Query para pantallas más grandes [cite: 193] */
 @media (min-width: 768px) {
     .grid-servicios {
-        grid-template-columns: repeat(3, 1fr); /* Tres columnas en desktop */
+        grid-template-columns: repeat(3, 1fr); /* Tres columnas en desktop [cite: 149] */
     }
+}
+
+article {
+    border: 1px solid var(--accent-color); /* Bordes con el color de acento [cite: 149] */
+    padding: 15px;
+    border-radius: 5px;
 }
 
 img {
     max-width: 100%; /* Asegura que la imagen no se rompa en móvil [cite: 86] */
     height: auto;
+    display: block;
+    margin: 0 auto;
 }
